@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lista de Tarefas Tipada | Asimov Jr.</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="cabecalho">
+    <h1>Gerenciador de Tarefas Tipado</h1>
+    <p>Capacitação TypeScript • Asimov Jr. 2026.2</p>
+  </header>
+
+  <main class="container">
+    <form id="form-tarefa" class="card-painel">
+      <div class="linha-inputs">
+        <input type="text" id="titulo" placeholder="Título da tarefa (mín. 3 letras)..." required />
+        <input type="text" id="descricao" placeholder="Descrição opcional..." />
+      </div>
+
+      <div class="linha-inputs">
+        <select id="prioridade" title="Prioridade">
+          <option value="1">Prioridade: Baixa</option>
+          <option value="2" selected>Prioridade: Média</option>
+          <option value="3">Prioridade: Alta</option>
+        </select>
+
+        <select id="categoria" title="Categoria">
+          <option value="Asimov Jr.">Asimov Jr.</option>
+          <option value="Faculdade">Faculdade</option>
+          <option value="Estudos">Estudos</option>
+          <option value="Pessoal">Pessoal</option>
+        </select>
+
+        <input type="date" id="prazo" title="Prazo de entrega" />
+        <button type="submit" class="btn-primario">Adicionar Tarefa</button>
+      </div>
+    </form>
+
+    <section class="card-painel filtros">
+      <input type="text" id="busca" placeholder="Buscar por título ou descrição..." />
+
+      <select id="filtro-status">
+        <option value="TODOS">Status: Todos</option>
+        <option value="PENDENTE">Pendentes</option>
+        <option value="CONCLUIDA">Concluídas</option>
+      </select>
+
+      <select id="filtro-categoria">
+        <option value="TODAS">Categoria: Todas</option>
+        <option value="Asimov Jr.">Asimov Jr.</option>
+        <option value="Faculdade">Faculdade</option>
+        <option value="Estudos">Estudos</option>
+        <option value="Pessoal">Pessoal</option>
+      </select>
+
+      <label class="checkbox-label">
+        <input type="checkbox" id="ordenar-prioridade" />
+        Ordenar por prioridade
+      </label>
+    </section>
+
+    <section id="lista-tarefas" class="lista-tarefas"></section>
+  </main>
+
+  <script type="module" src="./dist/main.js"></script>
+</body>
+</html>
