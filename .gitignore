@@ -11,5 +11,5 @@ Thumbs.db
 .vscode/
 .idea/
 
-dist/
+
 build/
