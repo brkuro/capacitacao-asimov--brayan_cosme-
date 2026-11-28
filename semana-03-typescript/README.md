@@ -2,6 +2,8 @@
 
 Entrega referente à terceira semana da **Capacitação Desktop 2026.2** da **Asimov Jr.** (UNIFEI). O objetivo deste projeto é aplicar os fundamentos do TypeScript em modo `strict` para modelar uma aplicação de gerenciamento de tarefas com segurança de tipos em tempo de compilação.
 
+🔗 **Acesse a aplicação online (GitHub Pages):** [Lista de Tarefas Tipada](https://brkuro.github.io/capacitacao-asimov--brayan_cosme-/semana-03-typescript/)
+
 ---
 
 ## 📋 Funcionalidades Implementadas
@@ -20,11 +22,17 @@ Entrega referente à terceira semana da **Capacitação Desktop 2026.2** da **As
 
 ## 🚀 Como Executar o Projeto
 
-### Pré-requisitos
+### Acesso Online
+A versão publicada está disponível diretamente pelo GitHub Pages:
+- https://brkuro.github.io/capacitacao-asimov--brayan_cosme-/semana-03-typescript/
+
+### Execução Local
+
+#### Pré-requisitos
 - [Node.js](https://nodejs.org/) instalado (para compilar o TypeScript via `tsc`).
 - Extensão **Live Server** no VS Code (ou qualquer servidor HTTP local para carregar módulos ES).
 
-### Passo a passo
+#### Passo a passo
 
 1. Clone o repositório e acesse a branch da entrega:
    ```bash
