@@ -26,6 +26,8 @@ Entrega referente à terceira semana da **Capacitação Desktop 2026.2** da **As
 
 ### Passo a passo
 
-1. Acesse a pasta do projeto:
+1. Clone o repositório e acesse a branch da entrega:
    ```bash
-   cd semana-03-typescript
+   git clone [https://github.com/brkuro/capacitacao-asimov--brayan_cosme-.git](https://github.com/brkuro/capacitacao-asimov--brayan_cosme-.git)
+   cd capacitacao-asimov--brayan_cosme-
+   git checkout semana-03-typescript
