@@ -1,0 +1,156 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  background-color: #121214;
+  color: #e1e1e6;
+  line-height: 1.5;
+  padding: 2rem 1rem;
+}
+
+.cabecalho {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.cabecalho h1 {
+  font-size: 1.75rem;
+  color: #ffffff;
+}
+
+.cabecalho p {
+  color: #a8a8b3;
+  font-size: 0.9rem;
+}
+
+.container {
+  max-width: 820px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.card-painel {
+  background-color: #202024;
+  padding: 1.25rem;
+  border-radius: 8px;
+  border: 1px solid #323238;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.linha-inputs,
+.filtros {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+}
+
+input[type="text"],
+input[type="date"],
+select {
+  flex: 1;
+  min-width: 150px;
+  padding: 0.65rem 0.8rem;
+  border-radius: 6px;
+  border: 1px solid #323238;
+  background-color: #121214;
+  color: #e1e1e6;
+  font-size: 0.9rem;
+}
+
+input:focus,
+select:focus {
+  outline: 2px solid #8257e5;
+  border-color: transparent;
+}
+
+button {
+  padding: 0.65rem 1rem;
+  border-radius: 6px;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  color: #ffffff;
+}
+
+.btn-primario {
+  background-color: #8257e5;
+}
+
+.btn-primario:hover {
+  background-color: #996dff;
+}
+
+.checkbox-label {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.9rem;
+  color: #c4c4cc;
+  cursor: pointer;
+}
+
+.lista-tarefas {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.tarefa-card {
+  background-color: #202024;
+  padding: 1rem 1.25rem;
+  border-radius: 8px;
+  border-left: 4px solid #8257e5;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.tarefa-card.concluida {
+  opacity: 0.6;
+  border-left-color: #04d361;
+}
+
+.tarefa-card.concluida strong {
+  text-decoration: line-through;
+}
+
+.tarefa-card.atrasada {
+  border-left-color: #f75a68;
+}
+
+.badge {
+  display: inline-block;
+  font-size: 0.75rem;
+  padding: 0.2rem 0.55rem;
+  border-radius: 4px;
+  background-color: #323238;
+  color: #e1e1e6;
+  margin-right: 0.35rem;
+  margin-top: 0.35rem;
+}
+
+.tarefa-card button[data-acao="concluir"] {
+  background-color: #00875f;
+}
+
+.tarefa-card button[data-acao="concluir"]:hover {
+  background-color: #00b37e;
+}
+
+.tarefa-card button[data-acao="remover"] {
+  background-color: #ab222e;
+}
+
+.tarefa-card button[data-acao="remover"]:hover {
+  background-color: #f75a68;
+}

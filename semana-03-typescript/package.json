@@ -1,0 +1,16 @@
+{
+  "name": "semana-03-typescript",
+  "version": "1.0.0",
+  "description": "Entrega referente à terceira semana da **Capacitação Desktop 2026.2** da **Asimov Jr.** (UNIFEI). O objetivo deste projeto é aplicar os fundamentos do TypeScript em modo `strict` para modelar uma aplicação de gerenciamento de tarefas com segurança de tipos em tempo de compilação.",
+  "main": "index.js",
+  "scripts": {
+    "build": "node \"./node_modules/typescript/bin/tsc\"",
+    "watch": "node \"./node_modules/typescript/bin/tsc\" --watch"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "typescript": "^7.0.2"
+  }
+}
