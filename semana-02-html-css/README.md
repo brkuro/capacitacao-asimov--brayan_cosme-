@@ -1,6 +1,6 @@
-# 🎨 Semana 2 — HTML e CSS (Portfólio Pessoal)
+# 🎨 Semana 4 — Tailwind CSS (Portfólio v2 e Design System)
 
-Desenvolvimento e publicação do portfólio pessoal multipáginas responsivo utilizando HTML5 semântico e CSS3 puro, referente à segunda semana da Capacitação Desktop da Asimov Jr.
+Reconstrução do portfólio pessoal multipáginas responsivo utilizando **Tailwind CSS v4** e documentação de um **Design System** mínimo (`design-system.html`), referente à quarta semana da Capacitação Desktop da Asimov Jr.
 
 ---
 
@@ -12,38 +12,26 @@ Desenvolvimento e publicação do portfólio pessoal multipáginas responsivo ut
 
 ## 📌 O que foi feito
 
-- **Estrutura Multipáginas Semântica:** Criação das páginas `index.html` (Home/Sobre), `portfolio.html` (Projetos), `curriculo.html` (Trajetória e Habilidades) e `contato.html` (Canais de contato), utilizando tags semânticas (`<header>`, `<nav>`, `<main>`, `<section>`, `<article>`, `<footer>`).
-- **Estilização Organizada em Arquivo Único:** Todo o estilo foi centralizado em `css/styles.css` (sem estilos inline), estruturado com **Variáveis CSS (`:root`)** para paleta de cores e tipografia.
-- **Layouts Modernos e Responsivos:** Uso combinado de **Flexbox** (barra de navegação, breadcrumb, alinhamento da seção principal e botões) e **CSS Grid** (grade responsiva de projetos e habilidades), adaptados via *Media Queries* para dispositivos móveis e desktop.
-- **Acessibilidade em Imagens:** Configuração de foto de perfil personalizada com texto descritivo (`alt`) e ajuste de enquadramento (`object-fit: cover` e `object-position`).
+- **Migração Completa para Tailwind CSS v4:** Substituição da antiga folha de estilos manual (`styles.css`) pelo build otimizado via `@tailwindcss/cli` (`src/input.css` → `css/output.css`), mantendo todas as páginas (`index.html`, `portfolio.html`, `curriculo.html`, `contato.html`) e adicionando a página `design-system.html`.
+- **Tema Customizado com `@theme`:** Definição centralizada de tokens visuais no CSS, incluindo paleta de cores própria (`brand`, `accent`, `surface-light`, `surface-dark`), tipografia (`Inter` e `JetBrains Mono`) e escalas de espaçamento.
+- **Componentes Padronizados com `@apply`:** Extração moderada de classes repetidas para componentes reutilizáveis (`.ds-btn`, `.ds-card`, `.ds-input` e `.ds-badge`), garantindo consistência visual entre as páginas e facilidade de reuso.
+- **Layout Responsivo Mobile-First:** Adaptação de todas as seções com classes utilitárias de Flexbox e CSS Grid responsivos (`sm:`, `md:`, `lg:`), além de formulário interativo em `contato.html` utilizando o componente de input padronizado.
 - **Desafios Bônus Concluídos:**
-  - 🌗 **Modo Escuro / Modo Claro:** Alternância dinâmica de temas através da manipulação do atributo `data-theme` e variáveis CSS.
-  - ✨ **Animações e Transições Sutis:** Animação de entrada (`@keyframes fadeIn`) e transições suaves de elevação (*hover*) em botões e cards.
-  - ⚡ **Otimização para Lighthouse:** Estrutura limpa, contraste adequado e metadados para pontuação $\ge 90$ em Performance e Acessibilidade.
+  - 🌗 **Modo Escuro com Prefixo `dark:`:** Alternância dinâmica entre temas claro e escuro controlada pela diretiva `@custom-variant dark` e persistência no `localStorage` via `js/theme.js`.
+  - ♿ **Estados de Foco e Hover Acessíveis:** Estilização dedicada para `:hover`, `:focus-visible` (anel de foco visível na cor primária) e `:disabled` em botões, links e campos de formulário.
 
 ---
 
 ## 💡 Visão Única (Diferencial)
 
-Como diferencial visual e técnico, integrei um **sistema de alternância de tema (Dark/Light Mode)** controlado por variáveis CSS no elemento raiz, acompanhado de uma paleta personalizada em tons escuros com destaque em laranja (`#f27609`). Além disso, estruturei a página `portfolio.html` com cards dedicados (*dashed border*) que reservam espaço visual para os próximos sistemas que serão construídos ao longo da capacitação.
+Como diferencial visual e arquitetural, criei o **Brkuro UI**, um Design System documentado na página `design-system.html` com estética voltada à engenharia de software (tons escuros em ardósia com destaque em esmeralda `#10b981` e tipografia monoespaçada para tags e tokens). Todos os componentes padronizados (`ds-btn`, `ds-card`, `ds-input` e `ds-badge`) foram projetados para serem portados diretamente para o **Gerenciador de Tarefas em Angular** nas próximas semanas da capacitação.
 
 ---
 
 ## 🛠️ Como Rodar Localmente
 
-1. Clone o repositório:
+1. Clone o repositório e acesse a branch da semana:
    ```bash
-   git clone https://github.com/brkuro/capacitacao-asimov--brayan_cosme-.git
-   ```
-2. Acesse o diretório da Semana 2:
-   ```bash
-   cd capacitacao-asimov--brayan_cosme-/semana-02-html-css
-   ```
-3. Abra o arquivo `index.html` diretamente no navegador ou inicie um servidor local com a extensão **Live Server** no VS Code.
-
----
-
-## ❓ Dificuldades Encontradas
-
-- **Enquadramento da Imagem de Perfil:** Como a fotografia original estava em formato vertical (retrato), o recorte circular padrão cortava a parte superior. Resolvi ajustando o posicionamento focal diretamente no CSS com `object-position: center 28%`.
-- **Evolução de Código Legado para Semântico:** Refatorar a estrutura base multipáginas que utilizava apenas tags `<div>` genéricas para elementos semânticos do HTML5, garantindo consistência de layout e responsividade em todas as 4 páginas.
+   git clone [https://github.com/brkuro/capacitacao-asimov--brayan_cosme-.git](https://github.com/brkuro/capacitacao-asimov--brayan_cosme-.git)
+   cd capacitacao-asimov--brayan_cosme-
+   git checkout semana-04-tailwind
