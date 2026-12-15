@@ -1,117 +1,152 @@
 <!DOCTYPE html>
-<html lang="pt-BR" data-theme="dark">
+<html lang="pt-BR" class="dark">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Currículo - Brayan Justiniano</title>
-  <link rel="stylesheet" href="css/styles.css">
+  <title>Currículo — Brayan Justiniano</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/output.css">
 </head>
 <body>
 
-  <header class="navbar">
-    <nav aria-label="Menu Principal">
-      <ul class="nav-links">
-        <li><a href="index.html">Home</a></li>
-        <li><a href="portfolio.html">Portfolio</a></li>
-        <li><a href="curriculo.html">Currículo</a></li>
-        <li><a href="contato.html">Contato</a></li>
-      </ul>
-    </nav>
-    <button id="theme-toggle" class="btn-theme" aria-label="Alternar tema">☀️</button>
+  <header class="sticky top-0 z-50 backdrop-blur-md bg-white/80 dark:bg-surface-dark/80 border-b border-slate-200 dark:border-slate-800">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+      <a href="index.html" class="font-mono font-bold text-base sm:text-lg text-slate-900 dark:text-white tracking-tight">
+        <span class="text-brand-600 dark:text-brand-400">&lt;</span>brkuro<span class="text-brand-600 dark:text-brand-400">/&gt;</span>
+      </a>
+
+      <nav aria-label="Menu Principal">
+        <ul class="flex flex-wrap items-center gap-1 sm:gap-2 text-sm font-medium">
+          <li><a href="index.html" class="px-3 py-1.5 rounded-lg text-slate-600 dark:text-slate-300 hover:text-brand-600 dark:hover:text-brand-400 hover:bg-slate-100 dark:hover:bg-slate-800/60 transition-colors">Home</a></li>
+          <li><a href="portfolio.html" class="px-3 py-1.5 rounded-lg text-slate-600 dark:text-slate-300 hover:text-brand-600 dark:hover:text-brand-400 hover:bg-slate-100 dark:hover:bg-slate-800/60 transition-colors">Portfólio</a></li>
+          <li><a href="curriculo.html" aria-current="page" class="px-3 py-1.5 rounded-lg bg-brand-500/10 text-brand-700 dark:text-brand-400">Currículo</a></li>
+          <li><a href="design-system.html" class="px-3 py-1.5 rounded-lg text-slate-600 dark:text-slate-300 hover:text-brand-600 dark:hover:text-brand-400 hover:bg-slate-100 dark:hover:bg-slate-800/60 transition-colors">Design System</a></li>
+          <li><a href="contato.html" class="px-3 py-1.5 rounded-lg text-slate-600 dark:text-slate-300 hover:text-brand-600 dark:hover:text-brand-400 hover:bg-slate-100 dark:hover:bg-slate-800/60 transition-colors">Contato</a></li>
+        </ul>
+      </nav>
+
+      <button id="theme-toggle" class="ds-btn ds-btn-ghost p-2 text-base" aria-label="Alternar tema">☀️</button>
+    </div>
   </header>
 
-  <main class="container fade-in">
+  <main class="ds-container space-y-10">
     <nav aria-label="Breadcrumb">
-      <ul class="breadcrumb">
-        <li><a href="index.html">Home</a></li>
-        <li>&gt;</li>
-        <li>Currículo</li>
-      </ul>
+      <ol class="flex items-center gap-2 text-sm text-slate-500 dark:text-slate-400">
+        <li><a href="index.html" class="hover:text-brand-600 dark:hover:text-brand-400 transition-colors">Home</a></li>
+        <li>/</li>
+        <li class="text-slate-900 dark:text-slate-200 font-medium">Currículo</li>
+      </ol>
     </nav>
 
-    <h1>Currículo</h1>
+    <h1 class="text-3xl sm:text-4xl font-bold text-slate-900 dark:text-white tracking-tight">Currículo</h1>
 
-    <section class="cv-section">
-      <h2>Dados Pessoais</h2>
-      <div class="cv-grid">
+    <section class="ds-card space-y-4">
+      <h2 class="text-xl font-semibold text-slate-900 dark:text-white border-b border-slate-200 dark:border-slate-800 pb-2">Dados Pessoais</h2>
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 text-sm">
         <div>
-          <h3>Nome:</h3>
-          <p>Brayan Justiniano de Oliveira Cosme</p>
+          <span class="font-mono text-xs text-brand-600 dark:text-brand-400 uppercase">Nome</span>
+          <p class="font-medium text-slate-900 dark:text-slate-100 mt-1">Brayan Justiniano de Oliveira Cosme</p>
         </div>
         <div>
-          <h3>Residência:</h3>
-          <p>Itajubá, Minas Gerais - Brasil</p>
+          <span class="font-mono text-xs text-brand-600 dark:text-brand-400 uppercase">Residência</span>
+          <p class="font-medium text-slate-900 dark:text-slate-100 mt-1">Itajubá, Minas Gerais — Brasil</p>
         </div>
         <div>
-          <h3>Idiomas:</h3>
-          <p>Português (Nativo)</p>
-          <p>Inglês (Leitura técnica e intermediário)</p>
+          <span class="font-mono text-xs text-brand-600 dark:text-brand-400 uppercase">Idiomas</span>
+          <p class="text-slate-700 dark:text-slate-300 mt-1">Português (Nativo) • Inglês (Técnico/Intermediário)</p>
         </div>
       </div>
     </section>
 
-    <section class="cv-section">
-      <h2>Sobre Mim</h2>
-      <p>
-        Graduando em Ciência da Computação pela Universidade Federal de Itajubá (UNIFEI) e Trainee da Divisão Desktop na empresa júnior Asimov Jr. 
+    <section class="space-y-3">
+      <h2 class="text-xl font-semibold text-slate-900 dark:text-white">Sobre Mim</h2>
+      <p class="text-slate-600 dark:text-slate-300 leading-relaxed">
+        Graduando em Ciência da Computação pela Universidade Federal de Itajubá (UNIFEI) e Trainee da Divisão Desktop na empresa júnior Asimov Jr.
         Tenho forte interesse em engenharia de software, estruturas de dados, algoritmos e desenvolvimento fullstack.
       </p>
-      <p>
-        No dia a dia acadêmico e profissional, foco em escrever código limpo, modularizado e bem documentado, explorando desde programação de baixo nível em C até interfaces web modernas com TypeScript e Angular.
+      <p class="text-slate-600 dark:text-slate-300 leading-relaxed">
+        No dia a dia acadêmico e profissional, foco em escrever código limpo, modularizado e bem documentado, explorando desde programação de baixo nível em C até interfaces web modernas com TypeScript, Angular e Tailwind CSS.
       </p>
     </section>
 
-    <section class="cv-section">
-      <h2>Educação</h2>
-      <div class="cv-item">
-        <h3>2024 - Em andamento</h3>
-        <p>Bacharelado em Ciência da Computação — Universidade Federal de Itajubá (UNIFEI)</p>
-      </div>
-    </section>
-
-    <section class="cv-section">
-      <h2>Habilidades</h2>
-      <div class="cv-grid">
-        <div class="card">
-          <h3>Linguagens</h3>
-          <p>C / C++ / Python / TypeScript / SQL (PostgreSQL) / Prolog</p>
+    <section class="space-y-4">
+      <h2 class="text-xl font-semibold text-slate-900 dark:text-white">Educação</h2>
+      <div class="ds-card flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+        <div>
+          <h3 class="font-semibold text-slate-900 dark:text-white">Bacharelado em Ciência da Computação</h3>
+          <p class="text-sm text-slate-600 dark:text-slate-300">Universidade Federal de Itajubá (UNIFEI)</p>
         </div>
-        <div class="card">
-          <h3>Desenvolvimento Web</h3>
-          <p>HTML5 Semântico / CSS3 (Flexbox & Grid) / Angular / Tailwind CSS</p>
+        <span class="ds-badge self-start sm:self-center">2024 — Em andamento</span>
+      </div>
+    </section>
+
+    <section class="space-y-4">
+      <h2 class="text-xl font-semibold text-slate-900 dark:text-white">Habilidades Técnicas</h2>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="ds-card space-y-3">
+          <h3 class="font-semibold text-slate-900 dark:text-white">Linguagens</h3>
+          <div class="flex flex-wrap gap-2">
+            <span class="ds-badge">C / C++</span>
+            <span class="ds-badge">Python</span>
+            <span class="ds-badge">TypeScript</span>
+            <span class="ds-badge">SQL (PostgreSQL)</span>
+            <span class="ds-badge">Prolog</span>
+          </div>
         </div>
-        <div class="card">
-          <h3>Ferramentas & Ambiente</h3>
-          <p>Git / GitHub / Linux (WSL Ubuntu) / CMake / VS Code / pgAdmin</p>
+        <div class="ds-card space-y-3">
+          <h3 class="font-semibold text-slate-900 dark:text-white">Desenvolvimento Web</h3>
+          <div class="flex flex-wrap gap-2">
+            <span class="ds-badge">HTML5 Semântico</span>
+            <span class="ds-badge">CSS3</span>
+            <span class="ds-badge">Tailwind CSS</span>
+            <span class="ds-badge">Angular</span>
+          </div>
+        </div>
+        <div class="ds-card space-y-3">
+          <h3 class="font-semibold text-slate-900 dark:text-white">Ferramentas & Ambiente</h3>
+          <div class="flex flex-wrap gap-2">
+            <span class="ds-badge-neutral">Git & GitHub</span>
+            <span class="ds-badge-neutral">Linux (WSL)</span>
+            <span class="ds-badge-neutral">CMake</span>
+            <span class="ds-badge-neutral">VS Code</span>
+            <span class="ds-badge-neutral">pgAdmin</span>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="cv-section">
-      <h2>Experiência</h2>
-      <div class="cv-item">
-        <h3>2026.2 - Atual</h3>
-        <p>Trainee da Divisão Desktop — Asimov Jr. (Itajubá, MG)</p>
-      </div>
-      <div class="cv-item">
-        <h3>2026.1</h3>
-        <p>Líder e Arquiteto de Testes — Projeto de Benchmarking de Algoritmos em C (UNIFEI)</p>
+    <section class="space-y-4">
+      <h2 class="text-xl font-semibold text-slate-900 dark:text-white">Experiência</h2>
+      <div class="space-y-4">
+        <div class="ds-card flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+          <div>
+            <h3 class="font-semibold text-slate-900 dark:text-white">Trainee da Divisão Desktop</h3>
+            <p class="text-sm text-slate-600 dark:text-slate-300">Asimov Jr. — Empresa Júnior da UNIFEI (Itajubá, MG)</p>
+          </div>
+          <span class="ds-badge self-start sm:self-center">2026.2 — Atual</span>
+        </div>
+
+        <div class="ds-card flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+          <div>
+            <h3 class="font-semibold text-slate-900 dark:text-white">Líder e Arquiteto de Testes</h3>
+            <p class="text-sm text-slate-600 dark:text-slate-300">Projeto de Benchmarking de Algoritmos em C (UNIFEI)</p>
+          </div>
+          <span class="ds-badge-neutral self-start sm:self-center">2026.1</span>
+        </div>
       </div>
     </section>
 
-    <section class="cv-section">
-      <h2>Contato</h2>
-      <p>E-mail: brayanjustinianooliveira59856@gmail.com</p>
-      <p>GitHub: <a href="https://github.com/brkuro" target="_blank" rel="noopener noreferrer">@brkuro</a></p>
-    </section>
-
-    <a href="index.html" class="back-link">&larr; Voltar ao início</a>
+    <div>
+      <a href="index.html" class="ds-btn ds-btn-ghost">&larr; Voltar ao início</a>
+    </div>
   </main>
 
-  <footer class="footer">
+  <footer class="border-t border-slate-200 dark:border-slate-800 py-6 text-center text-sm text-slate-500 dark:text-slate-400">
     <p>&copy; 2026 Brayan Justiniano — Capacitação Desktop Asimov Jr.</p>
   </footer>
 
-<script src="js/theme.js"></script>
+  <script src="js/theme.js"></script>
 </body>
 </html>

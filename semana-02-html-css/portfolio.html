@@ -1,82 +1,135 @@
 <!DOCTYPE html>
-<html lang="pt-BR" data-theme="dark">
+<html lang="pt-BR" class="dark">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Portfolio - Brayan Justiniano</title>
-  <link rel="stylesheet" href="css/styles.css">
+  <title>Portfólio — Brayan Justiniano</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/output.css">
 </head>
 <body>
 
-  <header class="navbar">
-    <nav aria-label="Menu Principal">
-      <ul class="nav-links">
-        <li><a href="index.html">Home</a></li>
-        <li><a href="portfolio.html">Portfolio</a></li>
-        <li><a href="curriculo.html">Currículo</a></li>
-        <li><a href="contato.html">Contato</a></li>
-      </ul>
-    </nav>
-    <button id="theme-toggle" class="btn-theme" aria-label="Alternar tema">☀️</button>
+  <header class="sticky top-0 z-50 backdrop-blur-md bg-white/80 dark:bg-surface-dark/80 border-b border-slate-200 dark:border-slate-800">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+      <a href="index.html" class="font-mono font-bold text-base sm:text-lg text-slate-900 dark:text-white tracking-tight">
+        <span class="text-brand-600 dark:text-brand-400">&lt;</span>brkuro<span class="text-brand-600 dark:text-brand-400">/&gt;</span>
+      </a>
+
+      <nav aria-label="Menu Principal">
+        <ul class="flex flex-wrap items-center gap-1 sm:gap-2 text-sm font-medium">
+          <li><a href="index.html" class="px-3 py-1.5 rounded-lg text-slate-600 dark:text-slate-300 hover:text-brand-600 dark:hover:text-brand-400 hover:bg-slate-100 dark:hover:bg-slate-800/60 transition-colors">Home</a></li>
+          <li><a href="portfolio.html" aria-current="page" class="px-3 py-1.5 rounded-lg bg-brand-500/10 text-brand-700 dark:text-brand-400">Portfólio</a></li>
+          <li><a href="curriculo.html" class="px-3 py-1.5 rounded-lg text-slate-600 dark:text-slate-300 hover:text-brand-600 dark:hover:text-brand-400 hover:bg-slate-100 dark:hover:bg-slate-800/60 transition-colors">Currículo</a></li>
+          <li><a href="design-system.html" class="px-3 py-1.5 rounded-lg text-slate-600 dark:text-slate-300 hover:text-brand-600 dark:hover:text-brand-400 hover:bg-slate-100 dark:hover:bg-slate-800/60 transition-colors">Design System</a></li>
+          <li><a href="contato.html" class="px-3 py-1.5 rounded-lg text-slate-600 dark:text-slate-300 hover:text-brand-600 dark:hover:text-brand-400 hover:bg-slate-100 dark:hover:bg-slate-800/60 transition-colors">Contato</a></li>
+        </ul>
+      </nav>
+
+      <button id="theme-toggle" class="ds-btn ds-btn-ghost p-2 text-base" aria-label="Alternar tema">☀️</button>
+    </div>
   </header>
 
-  <main class="container fade-in">
+  <main class="ds-container space-y-8">
     <nav aria-label="Breadcrumb">
-      <ul class="breadcrumb">
-        <li><a href="index.html">Home</a></li>
-        <li>&gt;</li>
-        <li>Portfolio</li>
-      </ul>
+      <ol class="flex items-center gap-2 text-sm text-slate-500 dark:text-slate-400">
+        <li><a href="index.html" class="hover:text-brand-600 dark:hover:text-brand-400 transition-colors">Home</a></li>
+        <li>/</li>
+        <li class="text-slate-900 dark:text-slate-200 font-medium">Portfólio</li>
+      </ol>
     </nav>
 
-    <h1>Portfolio</h1>
+    <div class="space-y-2">
+      <h1 class="text-3xl sm:text-4xl font-bold text-slate-900 dark:text-white tracking-tight">Portfólio de Projetos</h1>
+      <p class="text-slate-600 dark:text-slate-300">Sistemas acadêmicos, algoritmos de alto desempenho e aplicações web desenvolvidas na Asimov Jr.</p>
+    </div>
 
-    <section class="projects-grid">
-      <article class="card">
-        <span class="tag">C • Algoritmos</span>
-        <h3>Benchmark de Ordenação</h3>
-        <p>Software de benchmarking para avaliação empírica de desempenho entre algoritmos de ordenação em linguagem C.</p>
-        <a href="https://github.com/brkuro/BenchMarking_Algoritmos_Ordena-o" target="_blank" rel="noopener noreferrer" class="card-link">Ver no GitHub ↗</a>
+    <section class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+      <article class="ds-card flex flex-col justify-between gap-4">
+        <div class="space-y-3">
+          <span class="ds-badge">C • Algoritmos</span>
+          <h3 class="text-lg font-semibold text-slate-900 dark:text-white">Benchmark de Ordenação</h3>
+          <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+            Software de benchmarking para avaliação empírica de desempenho entre algoritmos de ordenação em linguagem C.
+          </p>
+        </div>
+        <a href="https://github.com/brkuro/BenchMarking_Algoritmos_Ordena-o" target="_blank" rel="noopener noreferrer" class="text-sm font-medium text-brand-600 dark:text-brand-400 hover:underline inline-flex items-center gap-1">
+          Ver no GitHub <span>↗</span>
+        </a>
       </article>
 
-      <article class="card">
-        <span class="tag">Python • Grafos</span>
-        <h3>Modelagem de FIIs com Grafos</h3>
-        <p>Projeto acadêmico modelando correlações de Fundos de Investimento Imobiliário usando teoria dos grafos.</p>
-        <a href="https://github.com/MathVB/Projeto-Grafos" target="_blank" rel="noopener noreferrer" class="card-link">Ver no GitHub ↗</a>
-      </article>
-      
-      <article class="card">
-        <span class="tag">HTML • TypeScript • CSS</span>
-        <h3>Sistema de Gestão de Treinos</h3>
-        <p>Aplicação web desenvolvida em Angular e Tailwind CSS para planejamento de fichas de treino, registro rápido de cargas durante a sessão e análise quantitativa de hipertrofia e evolução de força ao longo das semanas.
-</p>
-        <a href="https://github.com/brkuro/workout-tracker" target="_blank" rel="noopener noreferrer" class="card-link">Ver no GitHub ↗</a>
+      <article class="ds-card flex flex-col justify-between gap-4">
+        <div class="space-y-3">
+          <span class="ds-badge">Python • Grafos</span>
+          <h3 class="text-lg font-semibold text-slate-900 dark:text-white">Modelagem de FIIs com Grafos</h3>
+          <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+            Projeto acadêmico modelando correlações de Fundos de Investimento Imobiliário usando teoria dos grafos.
+          </p>
+        </div>
+        <a href="https://github.com/MathVB/Projeto-Grafos" target="_blank" rel="noopener noreferrer" class="text-sm font-medium text-brand-600 dark:text-brand-400 hover:underline inline-flex items-center gap-1">
+          Ver no GitHub <span>↗</span>
+        </a>
       </article>
 
-      <!-- Espaços reservados para os próximos projetos da capacitação -->
-      <article class="card card-placeholder">
-        <span class="tag">Em breve • Semanas 5 a 7</span>
-        <h3>Gerenciador de Tarefas</h3>
-        <p>Aplicação web completa a ser desenvolvida com Angular, TypeScript e Firebase durante a capacitação.</p>
-        <span class="status">Espaço reservado — Em desenvolvimento</span>
+      <article class="ds-card flex flex-col justify-between gap-4">
+        <div class="space-y-3">
+          <span class="ds-badge">Angular • TypeScript</span>
+          <h3 class="text-lg font-semibold text-slate-900 dark:text-white">Sistema de Gestão de Treinos</h3>
+          <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+            Aplicação web para planejamento de fichas de treino, registro de cargas e análise quantitativa de hipertrofia.
+          </p>
+        </div>
+        <a href="https://github.com/brkuro/workout-tracker" target="_blank" rel="noopener noreferrer" class="text-sm font-medium text-brand-600 dark:text-brand-400 hover:underline inline-flex items-center gap-1">
+          Ver no GitHub <span>↗</span>
+        </a>
       </article>
 
-      <article class="card card-placeholder">
-        <span class="tag">Em breve • Semanas 11 e 12</span>
-        <h3>Projeto Final Asimov Jr.</h3>
-        <p>Sistema fullstack completo integrando frontend moderno, banco de dados MongoDB e documentação no Notion.</p>
-        <span class="status">Espaço reservado — Previsto Fev/2027</span>
+      <article class="ds-card flex flex-col justify-between gap-4">
+        <div class="space-y-3">
+          <span class="ds-badge">TypeScript • DOM</span>
+          <h3 class="text-lg font-semibold text-slate-900 dark:text-white">Lista de Tarefas Tipada</h3>
+          <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+            Gerenciador de tarefas desenvolvido com TypeScript estrito, filtros dinâmicos e persistência em localStorage.
+          </p>
+        </div>
+        <a href="https://github.com/brkuro/capacitacao-asimov--brayan_cosme-/tree/main/semana-03-typescript" target="_blank" rel="noopener noreferrer" class="text-sm font-medium text-brand-600 dark:text-brand-400 hover:underline inline-flex items-center gap-1">
+          Ver no GitHub <span>↗</span>
+        </a>
+      </article>
+
+      <article class="ds-card border-dashed opacity-85 flex flex-col justify-between gap-4">
+        <div class="space-y-3">
+          <span class="ds-badge-neutral">Em breve • Semanas 5 a 7</span>
+          <h3 class="text-lg font-semibold text-slate-900 dark:text-white">Gerenciador de Tarefas Angular</h3>
+          <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+            Aplicação web completa integrada ao Design System deste portfólio, desenvolvida com Angular e Firebase.
+          </p>
+        </div>
+        <span class="text-xs font-mono text-slate-500 dark:text-slate-400">Em desenvolvimento</span>
+      </article>
+
+      <article class="ds-card border-dashed opacity-85 flex flex-col justify-between gap-4">
+        <div class="space-y-3">
+          <span class="ds-badge-neutral">Em breve • Semanas 11 e 12</span>
+          <h3 class="text-lg font-semibold text-slate-900 dark:text-white">Projeto Final Asimov Jr.</h3>
+          <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+            Sistema fullstack completo integrando frontend moderno, banco de dados MongoDB e documentação.
+          </p>
+        </div>
+        <span class="text-xs font-mono text-slate-500 dark:text-slate-400">Previsto Fev/2027</span>
       </article>
     </section>
 
-    <a href="index.html" class="back-link">&larr; Voltar ao início</a>
+    <div>
+      <a href="index.html" class="ds-btn ds-btn-ghost">&larr; Voltar ao início</a>
+    </div>
   </main>
 
-  <footer class="footer">
+  <footer class="border-t border-slate-200 dark:border-slate-800 py-6 text-center text-sm text-slate-500 dark:text-slate-400">
     <p>&copy; 2026 Brayan Justiniano — Capacitação Desktop Asimov Jr.</p>
   </footer>
 
-<script src="js/theme.js"></script>
+  <script src="js/theme.js"></script>
 </body>
 </html>

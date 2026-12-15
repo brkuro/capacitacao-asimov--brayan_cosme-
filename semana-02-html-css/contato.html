@@ -1,56 +1,109 @@
 <!DOCTYPE html>
-<html lang="pt-BR" data-theme="dark">
+<html lang="pt-BR" class="dark">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Contato - Brayan Justiniano</title>
-  <link rel="stylesheet" href="css/styles.css">
+  <title>Contato — Brayan Justiniano</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/output.css">
 </head>
 <body>
 
-  <header class="navbar">
-    <nav aria-label="Menu Principal">
-      <ul class="nav-links">
-        <li><a href="index.html">Home</a></li>
-        <li><a href="portfolio.html">Portfolio</a></li>
-        <li><a href="curriculo.html">Currículo</a></li>
-        <li><a href="contato.html">Contato</a></li>
-      </ul>
-    </nav>
-    <button id="theme-toggle" class="btn-theme" aria-label="Alternar tema">☀️</button>
+  <header class="sticky top-0 z-50 backdrop-blur-md bg-white/80 dark:bg-surface-dark/80 border-b border-slate-200 dark:border-slate-800">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+      <a href="index.html" class="font-mono font-bold text-base sm:text-lg text-slate-900 dark:text-white tracking-tight">
+        <span class="text-brand-600 dark:text-brand-400">&lt;</span>brkuro<span class="text-brand-600 dark:text-brand-400">/&gt;</span>
+      </a>
+
+      <nav aria-label="Menu Principal">
+        <ul class="flex flex-wrap items-center gap-1 sm:gap-2 text-sm font-medium">
+          <li><a href="index.html" class="px-3 py-1.5 rounded-lg text-slate-600 dark:text-slate-300 hover:text-brand-600 dark:hover:text-brand-400 hover:bg-slate-100 dark:hover:bg-slate-800/60 transition-colors">Home</a></li>
+          <li><a href="portfolio.html" class="px-3 py-1.5 rounded-lg text-slate-600 dark:text-slate-300 hover:text-brand-600 dark:hover:text-brand-400 hover:bg-slate-100 dark:hover:bg-slate-800/60 transition-colors">Portfólio</a></li>
+          <li><a href="curriculo.html" class="px-3 py-1.5 rounded-lg text-slate-600 dark:text-slate-300 hover:text-brand-600 dark:hover:text-brand-400 hover:bg-slate-100 dark:hover:bg-slate-800/60 transition-colors">Currículo</a></li>
+          <li><a href="design-system.html" class="px-3 py-1.5 rounded-lg text-slate-600 dark:text-slate-300 hover:text-brand-600 dark:hover:text-brand-400 hover:bg-slate-100 dark:hover:bg-slate-800/60 transition-colors">Design System</a></li>
+          <li><a href="contato.html" aria-current="page" class="px-3 py-1.5 rounded-lg bg-brand-500/10 text-brand-700 dark:text-brand-400">Contato</a></li>
+        </ul>
+      </nav>
+
+      <button id="theme-toggle" class="ds-btn ds-btn-ghost p-2 text-base" aria-label="Alternar tema">☀️</button>
+    </div>
   </header>
 
-  <main class="container fade-in">
+  <main class="ds-container space-y-8">
     <nav aria-label="Breadcrumb">
-      <ul class="breadcrumb">
-        <li><a href="index.html">Home</a></li>
-        <li>&gt;</li>
-        <li>Contato</li>
-      </ul>
+      <ol class="flex items-center gap-2 text-sm text-slate-500 dark:text-slate-400">
+        <li><a href="index.html" class="hover:text-brand-600 dark:hover:text-brand-400 transition-colors">Home</a></li>
+        <li>/</li>
+        <li class="text-slate-900 dark:text-slate-200 font-medium">Contato</li>
+      </ol>
     </nav>
 
-    <h1>Contato</h1>
+    <h1 class="text-3xl sm:text-4xl font-bold text-slate-900 dark:text-white tracking-tight">Contato</h1>
 
-    <section class="contact-box card">
-      <h3>E-mail:</h3>
-      <p><a href="mailto:brayanjustinianooliveira59856@gmail.com">brayanjustinianooliveira59856@gmail.com</a></p>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+      <section class="ds-card space-y-5">
+        <div>
+          <span class="font-mono text-xs text-brand-600 dark:text-brand-400 uppercase">E-mail</span>
+          <p class="mt-1">
+            <a href="mailto:brayanjustinianooliveira59856@gmail.com" class="text-slate-900 dark:text-white font-medium hover:text-brand-600 dark:hover:text-brand-400 break-all">
+              brayanjustinianooliveira59856@gmail.com
+            </a>
+          </p>
+        </div>
 
-      <h3>Localização:</h3>
-      <p>Itajubá, Minas Gerais — Brasil</p>
+        <div>
+          <span class="font-mono text-xs text-brand-600 dark:text-brand-400 uppercase">Localização</span>
+          <p class="mt-1 text-slate-700 dark:text-slate-300">Itajubá, Minas Gerais — Brasil</p>
+        </div>
 
-      <h3>Redes Sociais & Código:</h3>
-      <ul class="social-list">
-        <li><a href="https://github.com/brkuro" target="_blank" rel="noopener noreferrer">GitHub (@brkuro)</a></li>
-        <li><a href="https://github.com/brkuro/capacitacao-asimov--brayan_cosme-" target="_blank" rel="noopener noreferrer">Repositório da Capacitação</a></li>
-      </ul>
-    </section>
+        <div>
+          <span class="font-mono text-xs text-brand-600 dark:text-brand-400 uppercase">Redes Sociais & Código</span>
+          <ul class="mt-2 space-y-2 text-sm">
+            <li>
+              <a href="https://github.com/brkuro" target="_blank" rel="noopener noreferrer" class="text-brand-600 dark:text-brand-400 hover:underline">
+                GitHub (@brkuro) ↗
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com/brkuro/capacitacao-asimov--brayan_cosme-" target="_blank" rel="noopener noreferrer" class="text-brand-600 dark:text-brand-400 hover:underline">
+                Repositório da Capacitação ↗
+              </a>
+            </li>
+          </ul>
+        </div>
+      </section>
 
-    <a href="index.html" class="back-link">&larr; Voltar ao início</a>
+      <section class="ds-card">
+        <h2 class="text-lg font-semibold text-slate-900 dark:text-white mb-4">Envie uma mensagem rápida</h2>
+        <form action="mailto:brayanjustinianooliveira59856@gmail.com" method="post" enctype="text/plain" class="space-y-4">
+          <div>
+            <label for="nome" class="ds-label">Seu Nome</label>
+            <input type="text" id="nome" name="nome" required class="ds-input" placeholder="Digite seu nome">
+          </div>
+          <div>
+            <label for="email" class="ds-label">Seu E-mail</label>
+            <input type="email" id="email" name="email" required class="ds-input" placeholder="voce@exemplo.com">
+          </div>
+          <div>
+            <label for="mensagem" class="ds-label">Mensagem</label>
+            <textarea id="mensagem" name="mensagem" rows="3" required class="ds-input" placeholder="Escreva sua mensagem..."></textarea>
+          </div>
+          <button type="submit" class="ds-btn ds-btn-primary w-full">Enviar Mensagem</button>
+        </form>
+      </section>
+    </div>
+
+    <div>
+      <a href="index.html" class="ds-btn ds-btn-ghost">&larr; Voltar ao início</a>
+    </div>
   </main>
 
-  <footer class="footer">
+  <footer class="border-t border-slate-200 dark:border-slate-800 py-6 text-center text-sm text-slate-500 dark:text-slate-400">
     <p>&copy; 2026 Brayan Justiniano — Capacitação Desktop Asimov Jr.</p>
   </footer>
-<script src="js/theme.js"></script>
+
+  <script src="js/theme.js"></script>
 </body>
 </html>
