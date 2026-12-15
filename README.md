@@ -43,8 +43,8 @@ Olá! Este é o repositório central onde concentro todas as atividades, entrega
 | Semana 1 | 03/11 a 10/11 | Git e GitHub | ✅ Concluído |
 | Semana 2 | 10/11 a 17/11 | HTML e CSS | ✅ Concluído |
 | Semana 3 | 17/11 a 01/12 | TypeScript | ✅ Concluído |
-| Semana 4 | 01/12 a 08/12 | Tailwind CSS | 🔄 Em andamento |
-| Semana 5 | 08/12 a 15/12 | Angular — Parte 1 | ⬜ Não iniciado |
+| Semana 4 | 01/12 a 08/12 | Tailwind CSS | ✅ Concluído |
+| Semana 5 | 08/12 a 15/12 | Angular — Parte 1 | 🔄 Em andamento |
 | Semana 6 | 15/12 a 22/12 | Angular — Parte 2 | ⬜ Não iniciado |
 | — | 23/12 a 04/01 | Recesso de fim de ano | — |
 | Semana 7 | 05/01 a 12/01 | Firebase | ⬜ Não iniciado |
@@ -61,7 +61,7 @@ Olá! Este é o repositório central onde concentro todas as atividades, entrega
 
 Conforme as regras da capacitação, os projetos estruturados que evoluem ao longo das semanas possuem repositórios separados:
 
-* 📦 **Gerenciador de Tarefas (Semanas 5 a 7):** `gerenciador-tarefas-brayan` *(Em breve)*
+* 📦 **Gerenciador de Tarefas (Semanas 5 a 7):** `gerenciador-tarefas-brayan` ([Aqui](https://github.com/brkuro/gerenciador-tarefas-brayan-cosme))
 * 🔌 **API Backend (Semana 9):** `api-brayan` *(Em breve)*
 * 🚀 **Projeto Final (Semanas 11 e 12):** `projeto-final-brayan` *(Em breve)*
 
