@@ -1,0 +1,83 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  /* Tipografia */
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Paleta Customizada do Design System */
+  --color-brand-400: #34d399;
+  --color-brand-500: #10b981;
+  --color-brand-600: #059669;
+  --color-brand-700: #047857;
+
+  --color-accent-400: #38bdf8;
+  --color-accent-500: #0ea5e9;
+
+  --color-surface-light: #f8fafc;
+  --color-surface-dark: #0b1120;
+  --color-card-dark: #111827;
+
+  /* Espaçamentos customizados */
+  --spacing-container: 68rem;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-surface-light text-slate-800 dark:bg-surface-dark dark:text-slate-100 transition-colors duration-300 min-h-screen flex flex-col antialiased;
+  }
+}
+
+/* Componentes Padronizados do Design System */
+@layer components {
+  .ds-container {
+    @apply w-full max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 flex-1 py-8 sm:py-12;
+  }
+
+  /* Botões */
+  .ds-btn {
+    @apply inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-lg font-medium text-sm transition-all duration-200 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-500 disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+
+  .ds-btn-primary {
+    @apply bg-brand-600 text-white hover:bg-brand-700 dark:bg-brand-500 dark:text-slate-950 dark:hover:bg-brand-400 shadow-sm hover:shadow-md;
+  }
+
+  .ds-btn-outline {
+    @apply border border-slate-300 dark:border-slate-700 text-slate-700 dark:text-slate-200 hover:border-brand-500 dark:hover:border-brand-400 hover:text-brand-600 dark:hover:text-brand-400 bg-transparent;
+  }
+
+  .ds-btn-ghost {
+    @apply text-slate-600 dark:text-slate-300 hover:bg-slate-200/70 dark:hover:bg-slate-800/80;
+  }
+
+  /* Cards */
+  .ds-card {
+    @apply bg-white dark:bg-card-dark border border-slate-200 dark:border-slate-800 rounded-xl p-6 shadow-sm transition-all duration-200 hover:border-brand-500/50 dark:hover:border-brand-400/50 hover:shadow-md;
+  }
+
+  /* Badges / Tags */
+  .ds-badge {
+    @apply inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-mono font-medium bg-brand-500/10 text-brand-700 dark:bg-brand-400/15 dark:text-brand-400 border border-brand-500/20;
+  }
+
+  .ds-badge-neutral {
+    @apply inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-mono font-medium bg-slate-200/80 text-slate-700 dark:bg-slate-800 dark:text-slate-300 border border-slate-300/60 dark:border-slate-700;
+  }
+
+  /* Inputs */
+  .ds-label {
+    @apply block text-sm font-medium text-slate-700 dark:text-slate-300 mb-1.5;
+  }
+
+  .ds-input {
+    @apply w-full rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900/90 px-3.5 py-2.5 text-sm text-slate-900 dark:text-slate-100 placeholder:text-slate-400 dark:placeholder:text-slate-500 transition-colors focus:outline-none focus:border-brand-500 dark:focus:border-brand-400 focus:ring-2 focus:ring-brand-500/20;
+  }
+}

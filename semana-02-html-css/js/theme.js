@@ -1,20 +1,31 @@
 const htmlElement = document.documentElement;
 const themeToggleBtn = document.getElementById('theme-toggle');
 
-// 1. Verifica se já existe um tema salvo no navegador (padrão: 'dark')
-const savedTheme = localStorage.getItem('portfolio-theme') || 'dark';
-htmlElement.setAttribute('data-theme', savedTheme);
+// Carrega preferência salva ou usa dark como padrão
+const savedTheme = localStorage.getItem('theme') || 'dark';
+if (savedTheme === 'dark') {
+  htmlElement.classList.add('dark');
+} else {
+  htmlElement.classList.remove('dark');
+}
+
+function updateToggleIcon() {
+  if (!themeToggleBtn) return;
+  const isDark = htmlElement.classList.contains('dark');
+  themeToggleBtn.textContent = isDark ? '☀️' : '🌙';
+  themeToggleBtn.setAttribute(
+    'aria-label',
+    isDark ? 'Mudar para tema claro' : 'Mudar para tema escuro'
+  );
+}
+
+updateToggleIcon();
 
 if (themeToggleBtn) {
-  themeToggleBtn.textContent = savedTheme === 'dark' ? '☀️' : '🌙';
-
-  // 2. Alterna o tema ao clicar e salva no localStorage
   themeToggleBtn.addEventListener('click', () => {
-    const currentTheme = htmlElement.getAttribute('data-theme');
-    const newTheme = currentTheme === 'dark' ? 'light' : 'dark';
-
-    htmlElement.setAttribute('data-theme', newTheme);
-    localStorage.setItem('portfolio-theme', newTheme);
-    themeToggleBtn.textContent = newTheme === 'dark' ? '☀️' : '🌙';
+    htmlElement.classList.toggle('dark');
+    const currentTheme = htmlElement.classList.contains('dark') ? 'dark' : 'light';
+    localStorage.setItem('theme', currentTheme);
+    updateToggleIcon();
   });
 }

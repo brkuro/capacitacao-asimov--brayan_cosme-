@@ -1,0 +1,24 @@
+{
+  "name": "capacitacao-asimov--brayan_cosme-",
+  "version": "1.0.0",
+  "description": "Olá! Este é o repositório central onde concentro todas as atividades, entregas e acompanhamento da capacitação da área de **Desktop** da **Asimov Jr. (UNIFEI)** no ciclo 2026.2.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brkuro/capacitacao-asimov--brayan_cosme-.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/brkuro/capacitacao-asimov--brayan_cosme-/issues"
+  },
+  "homepage": "https://github.com/brkuro/capacitacao-asimov--brayan_cosme-#readme",
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "tailwindcss": "^4.3.5"
+  }
+}

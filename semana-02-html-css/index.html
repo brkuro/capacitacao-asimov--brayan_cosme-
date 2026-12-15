@@ -1,47 +1,73 @@
 <!DOCTYPE html>
-<html lang="pt-BR" data-theme="dark">
+<html lang="pt-BR" class="dark">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Portfólio Online de Brayan Justiniano — Ciência da Computação UNIFEI e Trainee Desktop Asimov Jr.">
-  <title>Brayan Justiniano - Portfolio Online</title>
-  <link rel="stylesheet" href="css/styles.css">
+  <title>Brayan Justiniano — Portfólio Online</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/output.css">
 </head>
 <body>
 
-  <header class="navbar">
-    <nav aria-label="Menu Principal">
-      <ul class="nav-links">
-        <li><a href="index.html">Home</a></li>
-        <li><a href="portfolio.html">Portfolio</a></li>
-        <li><a href="curriculo.html">Currículo</a></li>
-        <li><a href="contato.html">Contato</a></li>
-      </ul>
-    </nav>
-    <button id="theme-toggle" class="btn-theme" aria-label="Alternar tema">☀️</button>
+  <header class="sticky top-0 z-50 backdrop-blur-md bg-white/80 dark:bg-surface-dark/80 border-b border-slate-200 dark:border-slate-800">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+      <a href="index.html" class="font-mono font-bold text-base sm:text-lg text-slate-900 dark:text-white tracking-tight focus-visible:outline-2 focus-visible:outline-brand-500 rounded">
+        <span class="text-brand-600 dark:text-brand-400">&lt;</span>brkuro<span class="text-brand-600 dark:text-brand-400">/&gt;</span>
+      </a>
+
+      <nav aria-label="Menu Principal">
+        <ul class="flex flex-wrap items-center gap-1 sm:gap-2 text-sm font-medium">
+          <li><a href="index.html" aria-current="page" class="px-3 py-1.5 rounded-lg bg-brand-500/10 text-brand-700 dark:text-brand-400">Home</a></li>
+          <li><a href="portfolio.html" class="px-3 py-1.5 rounded-lg text-slate-600 dark:text-slate-300 hover:text-brand-600 dark:hover:text-brand-400 hover:bg-slate-100 dark:hover:bg-slate-800/60 transition-colors">Portfólio</a></li>
+          <li><a href="curriculo.html" class="px-3 py-1.5 rounded-lg text-slate-600 dark:text-slate-300 hover:text-brand-600 dark:hover:text-brand-400 hover:bg-slate-100 dark:hover:bg-slate-800/60 transition-colors">Currículo</a></li>
+          <li><a href="design-system.html" class="px-3 py-1.5 rounded-lg text-slate-600 dark:text-slate-300 hover:text-brand-600 dark:hover:text-brand-400 hover:bg-slate-100 dark:hover:bg-slate-800/60 transition-colors">Design System</a></li>
+          <li><a href="contato.html" class="px-3 py-1.5 rounded-lg text-slate-600 dark:text-slate-300 hover:text-brand-600 dark:hover:text-brand-400 hover:bg-slate-100 dark:hover:bg-slate-800/60 transition-colors">Contato</a></li>
+        </ul>
+      </nav>
+
+      <button id="theme-toggle" class="ds-btn ds-btn-ghost p-2 text-base" aria-label="Alternar tema">☀️</button>
+    </div>
   </header>
 
-  <main class="container">
-    <section class="hero fade-in">
-      <div class="hero-img-wrapper">
-        <img src="img/brayan-profile.jpg" alt="Foto de perfil de Brayan Justiniano">
+  <main class="ds-container flex items-center">
+    <section class="w-full flex flex-col md:flex-row items-center gap-8 md:gap-12 py-6">
+      <div class="relative shrink-0">
+        <div class="w-44 h-44 sm:w-56 sm:h-56 rounded-2xl overflow-hidden border-2 border-brand-500/40 shadow-xl ring-4 ring-brand-500/10">
+          <img src="img/brayan-profile.jpg" alt="Foto de perfil de Brayan Justiniano" class="w-full h-full object-cover">
+        </div>
+        <span class="ds-badge absolute -bottom-3 left-1/2 -translate-x-1/2 whitespace-nowrap bg-white dark:bg-card-dark shadow">
+          ● Disponível para projetos
+        </span>
       </div>
-      <div class="hero-info">
-        <h1>Brayan Justiniano de Oliveira Cosme</h1>
-        <h2>Ciência da Computação (UNIFEI) - Trainee Desktop (Asimov Jr.) - Desenvolvedor de Software</h2>
-        <p class="hero-bio">
-          Estudante de Ciência da Computação apaixonado por estruturas de dados, algoritmos e desenvolvimento web. 
-          Atualmente construindo aplicações modernas na capacitação Desktop da Asimov Jr.
+
+      <div class="text-center md:text-left space-y-4">
+        <div class="flex flex-wrap justify-center md:justify-start gap-2">
+          <span class="ds-badge">Ciência da Computação • UNIFEI</span>
+          <span class="ds-badge-neutral">Trainee Desktop • Asimov Jr.</span>
+        </div>
+
+        <h1 class="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight text-slate-900 dark:text-white leading-tight">
+          Brayan Justiniano de Oliveira Cosme
+        </h1>
+
+        <p class="text-base sm:text-lg text-slate-600 dark:text-slate-300 max-w-2xl leading-relaxed">
+          Estudante de Ciência da Computação apaixonado por estruturas de dados, algoritmos e desenvolvimento web.
+          Atualmente construindo aplicações modernas e escaláveis na capacitação Desktop da Asimov Jr.
         </p>
-        <div class="hero-buttons">
-          <a href="portfolio.html" class="btn btn-primary">Ver Projetos</a>
-          <a href="curriculo.html" class="btn btn-outline">Acessar Currículo</a>
+
+        <div class="flex flex-wrap items-center justify-center md:justify-start gap-3 pt-2">
+          <a href="portfolio.html" class="ds-btn ds-btn-primary">Ver Projetos</a>
+          <a href="curriculo.html" class="ds-btn ds-btn-outline">Acessar Currículo</a>
+          <a href="design-system.html" class="ds-btn ds-btn-ghost">Explorar Design System →</a>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="footer">
+  <footer class="border-t border-slate-200 dark:border-slate-800 py-6 text-center text-sm text-slate-500 dark:text-slate-400">
     <p>&copy; 2026 Brayan Justiniano — Capacitação Desktop Asimov Jr.</p>
   </footer>
 
