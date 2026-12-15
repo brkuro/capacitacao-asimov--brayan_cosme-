@@ -61,7 +61,7 @@ Olá! Este é o repositório central onde concentro todas as atividades, entrega
 
 Conforme as regras da capacitação, os projetos estruturados que evoluem ao longo das semanas possuem repositórios separados:
 
-* 📦 **Gerenciador de Tarefas (Semanas 5 a 7):** `gerenciador-tarefas-brayan` *(Em breve)*
+* 📦 **Gerenciador de Tarefas (Semanas 5 a 7):** `gerenciador-tarefas-brayan` ([Aqui](https://github.com/brkuro/gerenciador-tarefas-brayan-cosme))
 * 🔌 **API Backend (Semana 9):** `api-brayan` *(Em breve)*
 * 🚀 **Projeto Final (Semanas 11 e 12):** `projeto-final-brayan` *(Em breve)*
 
